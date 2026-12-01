@@ -1,31 +1,15 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-11-21T10:57:49+08:00",
+  "generatedAt": "2026-12-01T19:27:54+08:00",
   "totals": {
-    "orders": 1,
-    "orders_before_dedupe": 828,
-    "fresh_from_scan": 827,
+    "orders": 0,
+    "orders_before_dedupe": 12878,
+    "fresh_from_scan": 2537,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 1,
-    "brands": 165
+    "batches": 0,
+    "brands": 268
   },
-  "batches": [
-    {
-      "id": "2026-11-21/09-30",
-      "count": 1
-    }
-  ],
-  "orders": [
-    {
-      "jdOrderNo": "351882811248",
-      "gtOrderNo": "1261106090700873",
-      "brand": "海康威视",
-      "recipient": "王思祺",
-      "batch": "2026-11-21/09-30",
-      "pdf": "pdfs/2026-11-21/09-30/351882811248.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-11-21T10:57:32+08:00"
-    }
-  ]
+  "batches": [],
+  "orders": []
 }

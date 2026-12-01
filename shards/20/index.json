@@ -1,41 +1,31 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-11-21T10:57:49+08:00",
+  "generatedAt": "2026-12-01T19:27:54+08:00",
   "totals": {
-    "orders": 2,
-    "orders_before_dedupe": 828,
-    "fresh_from_scan": 827,
+    "orders": 1,
+    "orders_before_dedupe": 12878,
+    "fresh_from_scan": 2537,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
     "batches": 1,
-    "brands": 165
+    "brands": 268
   },
   "batches": [
     {
-      "id": "2026-11-21/09-30",
-      "count": 2
+      "id": "2026-12-01/18-00",
+      "count": 1
     }
   ],
   "orders": [
-    {
-      "jdOrderNo": "352106651527",
-      "gtOrderNo": "1261104150708078",
-      "brand": "⾼壹⼯机",
-      "recipient": "李忠华",
-      "batch": "2026-11-21/09-30",
-      "pdf": "pdfs/2026-11-21/09-30/352106651527.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-11-21T10:57:32+08:00"
-    },
     {
       "jdOrderNo": "352144885238",
       "gtOrderNo": "1261104172312151",
       "brand": "简⼯智能",
       "recipient": "黎思睿",
-      "batch": "2026-11-21/09-30",
-      "pdf": "pdfs/2026-11-21/09-30/352144885238.pdf",
+      "batch": "2026-12-01/18-00",
+      "pdf": "pdfs/2026-12-01/18-00/352144885238.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-11-21T10:57:32+08:00"
+      "exportedAt": "2026-12-01T19:27:54+08:00"
     }
   ]
 }

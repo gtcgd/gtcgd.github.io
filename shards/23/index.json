@@ -1,51 +1,15 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-11-21T10:57:49+08:00",
+  "generatedAt": "2026-12-01T19:27:54+08:00",
   "totals": {
-    "orders": 3,
-    "orders_before_dedupe": 828,
-    "fresh_from_scan": 827,
+    "orders": 0,
+    "orders_before_dedupe": 12878,
+    "fresh_from_scan": 2537,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 1,
-    "brands": 165
+    "batches": 0,
+    "brands": 268
   },
-  "batches": [
-    {
-      "id": "2026-11-21/09-30",
-      "count": 3
-    }
-  ],
-  "orders": [
-    {
-      "jdOrderNo": "351909828480",
-      "gtOrderNo": "1261109164110055",
-      "brand": "安吉尔",
-      "recipient": "秦呼南",
-      "batch": "2026-11-21/09-30",
-      "pdf": "pdfs/2026-11-21/09-30/351909828480.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-11-21T10:57:32+08:00"
-    },
-    {
-      "jdOrderNo": "351924143457",
-      "gtOrderNo": "1261110093701959",
-      "brand": "安赛瑞",
-      "recipient": "陈霞",
-      "batch": "2026-11-21/09-30",
-      "pdf": "pdfs/2026-11-21/09-30/351924143457.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-11-21T10:57:32+08:00"
-    },
-    {
-      "jdOrderNo": "351670282285",
-      "gtOrderNo": "1261110111604826",
-      "brand": "聚唐",
-      "recipient": "邓希平",
-      "batch": "2026-11-21/09-30",
-      "pdf": "pdfs/2026-11-21/09-30/351670282285.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-11-21T10:57:32+08:00"
-    }
-  ]
+  "batches": [],
+  "orders": []
 }
