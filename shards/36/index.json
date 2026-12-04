@@ -1,16 +1,20 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-03T16:53:08+08:00",
+  "generatedAt": "2026-12-04T10:10:51+08:00",
   "totals": {
-    "orders": 153,
-    "orders_before_dedupe": 17230,
-    "fresh_from_scan": 3226,
+    "orders": 155,
+    "orders_before_dedupe": 17236,
+    "fresh_from_scan": 3228,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 1,
+    "batches": 2,
     "brands": 283
   },
   "batches": [
+    {
+      "id": "2026-12-04/09-30",
+      "count": 2
+    },
     {
       "id": "2026-12-03/13-00",
       "count": 153
@@ -1546,6 +1550,26 @@
       "pdf": "pdfs/2026-12-03/13-00/351910570255.pdf",
       "pageCount": 1,
       "exportedAt": "2026-12-03T16:53:06+08:00"
+    },
+    {
+      "jdOrderNo": "352454770180",
+      "gtOrderNo": "1261128093200278",
+      "brand": "尚为",
+      "recipient": "刘焕",
+      "batch": "2026-12-04/09-30",
+      "pdf": "pdfs/2026-12-04/09-30/352454770180.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-04T10:10:49+08:00"
+    },
+    {
+      "jdOrderNo": "352316607032",
+      "gtOrderNo": "1261203160509496",
+      "brand": "⻨太保",
+      "recipient": "付成河（东桥）",
+      "batch": "2026-12-04/09-30",
+      "pdf": "pdfs/2026-12-04/09-30/352316607032.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-04T10:10:49+08:00"
     }
   ]
 }
