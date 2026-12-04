@@ -1,23 +1,27 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-04T10:10:51+08:00",
+  "generatedAt": "2026-12-04T15:51:15+08:00",
   "totals": {
-    "orders": 155,
-    "orders_before_dedupe": 17236,
-    "fresh_from_scan": 3228,
+    "orders": 157,
+    "orders_before_dedupe": 17245,
+    "fresh_from_scan": 3230,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 2,
+    "batches": 3,
     "brands": 283
   },
   "batches": [
     {
+      "id": "2026-12-04/13-00",
+      "count": 5
+    },
+    {
       "id": "2026-12-04/09-30",
-      "count": 2
+      "count": 1
     },
     {
       "id": "2026-12-03/13-00",
-      "count": 153
+      "count": 151
     }
   ],
   "orders": [
@@ -216,10 +220,10 @@
       "gtOrderNo": "1261203101403285",
       "brand": "薪薪",
       "recipient": "倪鹏",
-      "batch": "2026-12-03/13-00",
-      "pdf": "pdfs/2026-12-03/13-00/351921138349.pdf",
+      "batch": "2026-12-04/13-00",
+      "pdf": "pdfs/2026-12-04/13-00/351921138349.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-03T13:18:34+08:00"
+      "exportedAt": "2026-12-04T15:51:14+08:00"
     },
     {
       "jdOrderNo": "351920859340",
@@ -266,10 +270,10 @@
       "gtOrderNo": "1261203085501020",
       "brand": "",
       "recipient": "易时⽻转杨俊潇",
-      "batch": "2026-12-03/13-00",
-      "pdf": "pdfs/2026-12-03/13-00/351920248268.pdf",
+      "batch": "2026-12-04/13-00",
+      "pdf": "pdfs/2026-12-04/13-00/351920248268.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-03T13:18:34+08:00"
+      "exportedAt": "2026-12-04T15:40:36+08:00"
     },
     {
       "jdOrderNo": "351920084717",
@@ -1556,10 +1560,10 @@
       "gtOrderNo": "1261128093200278",
       "brand": "尚为",
       "recipient": "刘焕",
-      "batch": "2026-12-04/09-30",
-      "pdf": "pdfs/2026-12-04/09-30/352454770180.pdf",
+      "batch": "2026-12-04/13-00",
+      "pdf": "pdfs/2026-12-04/13-00/352454770180.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-04T10:10:49+08:00"
+      "exportedAt": "2026-12-04T13:28:01+08:00"
     },
     {
       "jdOrderNo": "352316607032",
@@ -1570,6 +1574,26 @@
       "pdf": "pdfs/2026-12-04/09-30/352316607032.pdf",
       "pageCount": 1,
       "exportedAt": "2026-12-04T10:10:49+08:00"
+    },
+    {
+      "jdOrderNo": "352452329575",
+      "gtOrderNo": "1261204100302444",
+      "brand": "",
+      "recipient": "郑奇",
+      "batch": "2026-12-04/13-00",
+      "pdf": "pdfs/2026-12-04/13-00/352452329575.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-04T15:51:14+08:00"
+    },
+    {
+      "jdOrderNo": "352177330915",
+      "gtOrderNo": "1261204150207546",
+      "brand": "⼤艺",
+      "recipient": "唐⽴明",
+      "batch": "2026-12-04/13-00",
+      "pdf": "pdfs/2026-12-04/13-00/352177330915.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-04T15:51:14+08:00"
     }
   ]
 }
