@@ -1,69 +1,31 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-01T19:27:54+08:00",
+  "generatedAt": "2026-12-08T09:06:38+08:00",
   "totals": {
-    "orders": 4,
-    "orders_before_dedupe": 12878,
-    "fresh_from_scan": 2537,
+    "orders": 1,
+    "orders_before_dedupe": 18796,
+    "fresh_from_scan": 3758,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 3,
-    "brands": 268
+    "batches": 1,
+    "brands": 291
   },
   "batches": [
     {
-      "id": "2026-12-01/18-00",
-      "count": 2
-    },
-    {
-      "id": "2026-11-25/18-00",
-      "count": 1
-    },
-    {
-      "id": "2026-11-25/13-00",
+      "id": "2026-12-07/09-30",
       "count": 1
     }
   ],
   "orders": [
     {
-      "jdOrderNo": "351951804946",
-      "gtOrderNo": "1261110174112023",
-      "brand": "海康威视",
-      "recipient": "苏⼩红",
-      "batch": "2026-11-25/13-00",
-      "pdf": "pdfs/2026-11-25/13-00/351951804946.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-11-25T16:15:30+08:00"
-    },
-    {
       "jdOrderNo": "352153781181",
       "gtOrderNo": "1261111141806013",
       "brand": "奔图",
       "recipient": "张⽂⾬",
-      "batch": "2026-12-01/18-00",
-      "pdf": "pdfs/2026-12-01/18-00/352153781181.pdf",
+      "batch": "2026-12-07/09-30",
+      "pdf": "pdfs/2026-12-07/09-30/352153781181.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-01T19:27:54+08:00"
-    },
-    {
-      "jdOrderNo": "352032116986",
-      "gtOrderNo": "1261111105103793",
-      "brand": "⾦辉",
-      "recipient": "技术科",
-      "batch": "2026-11-25/18-00",
-      "pdf": "pdfs/2026-11-25/18-00/352032116986.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-11-25T18:41:58+08:00"
-    },
-    {
-      "jdOrderNo": "352052984058",
-      "gtOrderNo": "1261112102902776",
-      "brand": "欧伦泰",
-      "recipient": "候乃军（毓秀街单宿南沿江开办）",
-      "batch": "2026-12-01/18-00",
-      "pdf": "pdfs/2026-12-01/18-00/352052984058.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-01T19:27:54+08:00"
+      "exportedAt": "2026-12-07T09:51:05+08:00"
     }
   ]
 }

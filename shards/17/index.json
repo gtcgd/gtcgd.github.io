@@ -1,31 +1,15 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-01T19:27:54+08:00",
+  "generatedAt": "2026-12-08T09:06:38+08:00",
   "totals": {
-    "orders": 1,
-    "orders_before_dedupe": 12878,
-    "fresh_from_scan": 2537,
+    "orders": 0,
+    "orders_before_dedupe": 18796,
+    "fresh_from_scan": 3758,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 1,
-    "brands": 268
+    "batches": 0,
+    "brands": 291
   },
-  "batches": [
-    {
-      "id": "2026-12-01/18-00",
-      "count": 1
-    }
-  ],
-  "orders": [
-    {
-      "jdOrderNo": "352038077399",
-      "gtOrderNo": "1261029083300342",
-      "brand": "钢盾",
-      "recipient": "曹慧璠",
-      "batch": "2026-12-01/18-00",
-      "pdf": "pdfs/2026-12-01/18-00/352038077399.pdf",
-      "pageCount": 2,
-      "exportedAt": "2026-12-01T19:27:54+08:00"
-    }
-  ]
+  "batches": [],
+  "orders": []
 }
