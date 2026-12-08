@@ -1,18 +1,18 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-08T09:06:38+08:00",
+  "generatedAt": "2026-12-08T10:34:11+08:00",
   "totals": {
     "orders": 4,
-    "orders_before_dedupe": 18796,
-    "fresh_from_scan": 3758,
+    "orders_before_dedupe": 1347,
+    "fresh_from_scan": 704,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
     "batches": 1,
-    "brands": 291
+    "brands": 156
   },
   "batches": [
     {
-      "id": "2026-12-07/09-30",
+      "id": "2026-12-08/09-30",
       "count": 4
     }
   ],
@@ -22,40 +22,40 @@
       "gtOrderNo": "1261123092401228",
       "brand": "卫俪",
       "recipient": "杜忠学",
-      "batch": "2026-12-07/09-30",
-      "pdf": "pdfs/2026-12-07/09-30/352407886966.pdf",
+      "batch": "2026-12-08/09-30",
+      "pdf": "pdfs/2026-12-08/09-30/352407886966.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-07T09:51:05+08:00"
+      "exportedAt": "2026-12-08T09:53:56+08:00"
     },
     {
       "jdOrderNo": "352285076522",
       "gtOrderNo": "1261123110504162",
       "brand": "简⼯智能",
       "recipient": "俄吉尔合",
-      "batch": "2026-12-07/09-30",
-      "pdf": "pdfs/2026-12-07/09-30/352285076522.pdf",
+      "batch": "2026-12-08/09-30",
+      "pdf": "pdfs/2026-12-08/09-30/352285076522.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-07T09:51:05+08:00"
+      "exportedAt": "2026-12-08T09:53:56+08:00"
     },
     {
       "jdOrderNo": "352074372512",
       "gtOrderNo": "1261123140305794",
       "brand": "海康威视",
       "recipient": "于琳",
-      "batch": "2026-12-07/09-30",
-      "pdf": "pdfs/2026-12-07/09-30/352074372512.pdf",
+      "batch": "2026-12-08/09-30",
+      "pdf": "pdfs/2026-12-08/09-30/352074372512.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-07T09:51:05+08:00"
+      "exportedAt": "2026-12-08T09:53:56+08:00"
     },
     {
       "jdOrderNo": "352411364439",
       "gtOrderNo": "1261123142306050",
       "brand": "⼤华",
       "recipient": "王伟",
-      "batch": "2026-12-07/09-30",
-      "pdf": "pdfs/2026-12-07/09-30/352411364439.pdf",
+      "batch": "2026-12-08/09-30",
+      "pdf": "pdfs/2026-12-08/09-30/352411364439.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-07T09:51:05+08:00"
+      "exportedAt": "2026-12-08T09:53:56+08:00"
     }
   ]
 }
