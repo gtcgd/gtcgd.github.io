@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-08T10:34:11+08:00",
+  "totals": {
+    "orders": 5,
+    "orders_before_dedupe": 1347,
+    "fresh_from_scan": 704,
+    "retained_from_old_index": 0,
+    "dropped_missing_pdf": 0,
+    "batches": 1,
+    "brands": 156
+  },
+  "batches": [
+    {
+      "id": "2026-12-08/09-30",
+      "count": 5
+    }
+  ],
+  "orders": [
+    {
+      "jdOrderNo": "352587610964",
+      "gtOrderNo": "1261207162708299",
+      "brand": "百锐",
+      "recipient": "张政",
+      "batch": "2026-12-08/09-30",
+      "pdf": "pdfs/2026-12-08/09-30/352587610964.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-08T10:32:42+08:00"
+    },
+    {
+      "jdOrderNo": "352483644967",
+      "gtOrderNo": "1261207150506243",
+      "brand": "鑫铭铁",
+      "recipient": "刘丹",
+      "batch": "2026-12-08/09-30",
+      "pdf": "pdfs/2026-12-08/09-30/352483644967.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-08T10:32:42+08:00"
+    },
+    {
+      "jdOrderNo": "352476258236",
+      "gtOrderNo": "1261207141705169",
+      "brand": "",
+      "recipient": "芮曙",
+      "batch": "2026-12-08/09-30",
+      "pdf": "pdfs/2026-12-08/09-30/352476258236.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-08T10:32:42+08:00"
+    },
+    {
+      "jdOrderNo": "352448581320",
+      "gtOrderNo": "1261208081100171",
+      "brand": "德玛仕",
+      "recipient": "梁雅婧",
+      "batch": "2026-12-08/09-30",
+      "pdf": "pdfs/2026-12-08/09-30/352448581320.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-08T10:32:42+08:00"
+    },
+    {
+      "jdOrderNo": "351972993837",
+      "gtOrderNo": "1261208084800565",
+      "brand": "⻜利浦",
+      "recipient": "陈毅云",
+      "batch": "2026-12-08/09-30",
+      "pdf": "pdfs/2026-12-08/09-30/351972993837.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-08T10:32:42+08:00"
+    }
+  ]
+}
