@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-11-02T14:05:17+08:00",
+  "totals": {
+    "orders": 0,
+    "orders_before_dedupe": 1359,
+    "fresh_from_scan": 778,
+    "retained_from_old_index": 0,
+    "dropped_missing_pdf": 0,
+    "batches": 0,
+    "brands": 164
+  },
+  "batches": [],
+  "orders": []
+}
