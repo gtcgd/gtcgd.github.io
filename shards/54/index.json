@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-17T15:49:46+08:00",
+  "totals": {
+    "orders": 3,
+    "orders_before_dedupe": 13189,
+    "fresh_from_scan": 3106,
+    "retained_from_old_index": 0,
+    "dropped_missing_pdf": 0,
+    "batches": 1,
+    "brands": 271
+  },
+  "batches": [
+    {
+      "id": "2026-12-17/13-00",
+      "count": 3
+    }
+  ],
+  "orders": [
+    {
+      "jdOrderNo": "352055520559",
+      "gtOrderNo": "1261216154704719",
+      "brand": "公⽜",
+      "recipient": "魏业扬",
+      "batch": "2026-12-17/13-00",
+      "pdf": "pdfs/2026-12-17/13-00/352055520559.pdf",
+      "pageCount": 2,
+      "exportedAt": "2026-12-17T15:49:45+08:00"
+    },
+    {
+      "jdOrderNo": "352055446543",
+      "gtOrderNo": "1261217144704082",
+      "brand": "鲁堡",
+      "recipient": "万勇",
+      "batch": "2026-12-17/13-00",
+      "pdf": "pdfs/2026-12-17/13-00/352055446543.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-17T15:49:45+08:00"
+    },
+    {
+      "jdOrderNo": "352054881039",
+      "gtOrderNo": "1261211141104379",
+      "brand": "公⽜",
+      "recipient": "张凡",
+      "batch": "2026-12-17/13-00",
+      "pdf": "pdfs/2026-12-17/13-00/352054881039.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-17T15:49:45+08:00"
+    }
+  ]
+}
