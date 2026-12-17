@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-17T19:01:53+08:00",
+  "totals": {
+    "orders": 1,
+    "orders_before_dedupe": 5620,
+    "fresh_from_scan": 1406,
+    "retained_from_old_index": 0,
+    "dropped_missing_pdf": 0,
+    "batches": 1,
+    "brands": 219
+  },
+  "batches": [
+    {
+      "id": "2026-12-17/18-00",
+      "count": 1
+    }
+  ],
+  "orders": [
+    {
+      "jdOrderNo": "352071019053",
+      "gtOrderNo": "1261217171806612",
+      "brand": "得印",
+      "recipient": "曾庆明",
+      "batch": "2026-12-17/18-00",
+      "pdf": "pdfs/2026-12-17/18-00/352071019053.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-17T18:47:34+08:00"
+    }
+  ]
+}

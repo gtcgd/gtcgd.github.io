@@ -1,201 +1,45 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-08T10:34:11+08:00",
+  "generatedAt": "2026-12-17T19:01:53+08:00",
   "totals": {
-    "orders": 18,
-    "orders_before_dedupe": 1347,
-    "fresh_from_scan": 704,
+    "orders": 2,
+    "orders_before_dedupe": 5620,
+    "fresh_from_scan": 1406,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 1,
-    "brands": 156
+    "batches": 2,
+    "brands": 219
   },
   "batches": [
     {
-      "id": "2026-12-08/09-30",
-      "count": 18
+      "id": "2026-12-17/18-00",
+      "count": 1
+    },
+    {
+      "id": "2026-12-14/13-00",
+      "count": 1
     }
   ],
   "orders": [
-    {
-      "jdOrderNo": "352509389461",
-      "gtOrderNo": "1261201143507701",
-      "brand": "得⼒",
-      "recipient": "凌翠（⼯作⽇送货）必须送上",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352509389461.pdf",
-      "pageCount": 2,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352276250425",
-      "gtOrderNo": "1261201154109476",
-      "brand": "",
-      "recipient": "胡欢",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352276250425.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352152076322",
-      "gtOrderNo": "1261201150808473",
-      "brand": "绿联",
-      "recipient": "刘军伟",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352152076322.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352145299971",
-      "gtOrderNo": "1261201150908490",
-      "brand": "⻰跃云津",
-      "recipient": "胡欢",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352145299971.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
     {
       "jdOrderNo": "351889019727",
       "gtOrderNo": "1261201144507891",
       "brand": "京狼途",
       "recipient": "罗涛",
-      "batch": "2026-12-08/09-30",
+      "batch": "2026-12-17/18-00",
       "pdf": "pdfs/2026-12-08/09-30/351889019727.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352402484316",
-      "gtOrderNo": "1261201164911515",
-      "brand": "悍德森",
-      "recipient": "李晓",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352402484316.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352399014431",
-      "gtOrderNo": "1261201173412734",
-      "brand": "",
-      "recipient": "综合检测室段红亮",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352399014431.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "351890146287",
-      "gtOrderNo": "1261201162410807",
-      "brand": "海能达",
-      "recipient": "赖锦荣",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/351890146287.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352447820228",
-      "gtOrderNo": "1261201204314505",
-      "brand": "美沃奇",
-      "recipient": "原宗阳",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352447820228.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T10:32:42+08:00"
-    },
-    {
-      "jdOrderNo": "352405199324",
-      "gtOrderNo": "1261201202114387",
-      "brand": "",
-      "recipient": "⼴南所杨超",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352405199324.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352401016703",
-      "gtOrderNo": "1261201200914311",
-      "brand": "",
-      "recipient": "⼴珠所李靖",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352401016703.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352385619368",
-      "gtOrderNo": "1261202092301553",
-      "brand": "艾特嘉华",
-      "recipient": "孙亚军",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352385619368.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352369601963",
-      "gtOrderNo": "1261202084800644",
-      "brand": "沈迈",
-      "recipient": "陈尚林",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352369601963.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352224722034",
-      "gtOrderNo": "1261202083200356",
-      "brand": "绿联",
-      "recipient": "邝颖瑶",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352224722034.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352158639746",
-      "gtOrderNo": "1261201135706998",
-      "brand": "纽曼",
-      "recipient": "韩笑",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352158639746.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
+      "exportedAt": "2026-12-17T18:47:34+08:00"
     },
     {
       "jdOrderNo": "351908865292",
       "gtOrderNo": "1261202075700105",
       "brand": "史丹利",
       "recipient": "陈智宁（普通）",
-      "batch": "2026-12-08/09-30",
+      "batch": "2026-12-14/13-00",
       "pdf": "pdfs/2026-12-08/09-30/351908865292.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352444591109",
-      "gtOrderNo": "1261202110204131",
-      "brand": "海康威视",
-      "recipient": "⽩紫薇",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352444591109.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
-    },
-    {
-      "jdOrderNo": "352409739580",
-      "gtOrderNo": "1261202094702137",
-      "brand": "华荣",
-      "recipient": "陈逸（良）",
-      "batch": "2026-12-08/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352409739580.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-08T09:53:56+08:00"
+      "exportedAt": "2026-12-14T14:12:22+08:00"
     }
   ]
 }

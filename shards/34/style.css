@@ -467,6 +467,29 @@ footer code {
   color: #34495e;
 }
 
+/* === 同步 modal === */
+.sync-status {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--c-text);
+  margin-bottom: 6px;
+}
+.sync-status.running { color: var(--c-accent-dark); }
+.sync-status.success { color: var(--c-success); }
+.sync-status.error { color: #c0392b; }
+.sync-tip {
+  margin: 0 0 12px;
+  line-height: 1.6;
+}
+.sync-log-box {
+  margin-top: 0;
+  max-height: 320px;
+}
+.sync-log-box pre:empty::before {
+  content: "等待同步日志…";
+  color: var(--c-muted);
+}
+
 /* === 商家页提醒(搜不到先刷新) === */
 .refresh-tip {
   display: flex;
