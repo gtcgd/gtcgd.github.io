@@ -45,7 +45,9 @@
 
   async function load() {
     try {
-      const res = await fetch("shards.json", { cache: "default" });
+      // no-cache: 每次向服务端做条件请求(ETag/Last-Modified), 有更新才重新下载;
+      // 避免浏览器长期拿旧 shards.json, 也避免每次强制全量下载。
+      const res = await fetch("shards.json", { cache: "no-cache" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const obj = await res.json();
       STATE.shards = obj.shards || [];
@@ -53,13 +55,23 @@
         (s.orders || []).map((o) => ({ ...o, _shard: s }))
       );
       $("#total-count").textContent = STATE.index.length;
-      $("#shard-info").textContent = `共 ${STATE.shards.length} 个分片`;
+      const ver = obj.version ? ` · 版本 ${obj.version}` : "";
+      const gen = obj.generatedAt ? ` · 更新于 ${formatTime(obj.generatedAt)}` : "";
+      $("#shard-info").textContent = `共 ${STATE.shards.length} 个分片${ver}${gen}`;
       render();
     } catch (e) {
       console.error(e);
       $("#empty").textContent = "无法加载分片数据，请联系管理员。";
       $("#empty").classList.add("show");
     }
+  }
+
+  function formatTime(iso) {
+    if (!iso) return "";
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return String(iso);
+    const pad = (n) => String(n).padStart(2, "0");
+    return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
   }
 
   function render() {

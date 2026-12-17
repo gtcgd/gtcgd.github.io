@@ -1,0 +1,8 @@
+# 二进制文件禁止任何换行符转换（PDF 被 CRLF 转换会损坏且 git 反复告警）
+*.pdf binary
+# 文本文件统一 LF 存储/检出，避免 Windows 下 autocrlf 造成无意义 diff
+*.json text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.md text eol=lf
