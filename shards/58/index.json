@@ -1,19 +1,19 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-18T15:41:09+08:00",
+  "generatedAt": "2026-12-18T17:18:48+08:00",
   "totals": {
-    "orders": 57,
-    "orders_before_dedupe": 7019,
-    "fresh_from_scan": 1589,
+    "orders": 63,
+    "orders_before_dedupe": 7488,
+    "fresh_from_scan": 1647,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
     "batches": 1,
-    "brands": 226
+    "brands": 228
   },
   "batches": [
     {
       "id": "2026-12-18/13-00",
-      "count": 57
+      "count": 63
     }
   ],
   "orders": [
@@ -586,6 +586,66 @@
       "pdf": "pdfs/2026-12-18/13-00/352067536367.pdf",
       "pageCount": 1,
       "exportedAt": "2026-12-18T15:41:08+08:00"
+    },
+    {
+      "jdOrderNo": "352724824628",
+      "gtOrderNo": "1261218161905496",
+      "brand": "红旗",
+      "recipient": "许毅",
+      "batch": "2026-12-18/13-00",
+      "pdf": "pdfs/2026-12-18/13-00/352724824628.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-18T17:18:47+08:00"
+    },
+    {
+      "jdOrderNo": "352723725813",
+      "gtOrderNo": "1261218171206392",
+      "brand": "讯浦",
+      "recipient": "刘建东",
+      "batch": "2026-12-18/13-00",
+      "pdf": "pdfs/2026-12-18/13-00/352723725813.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-18T17:18:47+08:00"
+    },
+    {
+      "jdOrderNo": "352723725781",
+      "gtOrderNo": "1261218171206409",
+      "brand": "讯浦",
+      "recipient": "张⽣⾠",
+      "batch": "2026-12-18/13-00",
+      "pdf": "pdfs/2026-12-18/13-00/352723725781.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-18T17:18:47+08:00"
+    },
+    {
+      "jdOrderNo": "352723725749",
+      "gtOrderNo": "1261218171206399",
+      "brand": "讯浦",
+      "recipient": "张建⽂",
+      "batch": "2026-12-18/13-00",
+      "pdf": "pdfs/2026-12-18/13-00/352723725749.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-18T17:18:47+08:00"
+    },
+    {
+      "jdOrderNo": "352722954741",
+      "gtOrderNo": "1261217171106520",
+      "brand": "清华同⽅",
+      "recipient": "唐兴琪",
+      "batch": "2026-12-18/13-00",
+      "pdf": "pdfs/2026-12-18/13-00/352722954741.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-18T17:18:47+08:00"
+    },
+    {
+      "jdOrderNo": "352720180470",
+      "gtOrderNo": "1261218131003182",
+      "brand": "亿⼒",
+      "recipient": "林南汐",
+      "batch": "2026-12-18/13-00",
+      "pdf": "pdfs/2026-12-18/13-00/352720180470.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-18T17:18:47+08:00"
     }
   ]
 }
