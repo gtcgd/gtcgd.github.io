@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-18T13:02:38+08:00",
+  "totals": {
+    "orders": 2,
+    "orders_before_dedupe": 6554,
+    "fresh_from_scan": 1534,
+    "retained_from_old_index": 0,
+    "dropped_missing_pdf": 0,
+    "batches": 1,
+    "brands": 224
+  },
+  "batches": [
+    {
+      "id": "2026-12-18/13-00",
+      "count": 2
+    }
+  ],
+  "orders": [
+    {
+      "jdOrderNo": "352072228526",
+      "gtOrderNo": "1261218113902787",
+      "brand": "尚为",
+      "recipient": "梁润泽",
+      "batch": "2026-12-18/13-00",
+      "pdf": "pdfs/2026-12-18/13-00/352072228526.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-18T13:02:35+08:00"
+    },
+    {
+      "jdOrderNo": "352072111726",
+      "gtOrderNo": "1261218112602608",
+      "brand": "海尔",
+      "recipient": "熊昱霖",
+      "batch": "2026-12-18/13-00",
+      "pdf": "pdfs/2026-12-18/13-00/352072111726.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-18T13:02:35+08:00"
+    }
+  ]
+}
