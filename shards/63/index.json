@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-21T11:35:45+08:00",
+  "totals": {
+    "orders": 1,
+    "orders_before_dedupe": 9233,
+    "fresh_from_scan": 1855,
+    "retained_from_old_index": 0,
+    "dropped_missing_pdf": 0,
+    "batches": 1,
+    "brands": 233
+  },
+  "batches": [
+    {
+      "id": "2026-12-21/09-30",
+      "count": 1
+    }
+  ],
+  "orders": [
+    {
+      "jdOrderNo": "352109678988",
+      "gtOrderNo": "1261221101700935",
+      "brand": "尚为",
+      "recipient": "张远鹏",
+      "batch": "2026-12-21/09-30",
+      "pdf": "pdfs/2026-12-21/09-30/352109678988.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T11:35:44+08:00"
+    }
+  ]
+}
