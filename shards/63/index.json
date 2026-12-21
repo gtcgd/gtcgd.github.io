@@ -1,19 +1,19 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-21T15:45:56+08:00",
+  "generatedAt": "2026-12-21T17:02:11+08:00",
   "totals": {
-    "orders": 54,
-    "orders_before_dedupe": 10081,
-    "fresh_from_scan": 1908,
+    "orders": 68,
+    "orders_before_dedupe": 10533,
+    "fresh_from_scan": 1952,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
     "batches": 1,
-    "brands": 235
+    "brands": 236
   },
   "batches": [
     {
       "id": "2026-12-21/13-00",
-      "count": 54
+      "count": 68
     }
   ],
   "orders": [
@@ -556,6 +556,146 @@
       "pdf": "pdfs/2026-12-21/13-00/352114330348.pdf",
       "pageCount": 1,
       "exportedAt": "2026-12-21T15:45:55+08:00"
+    },
+    {
+      "jdOrderNo": "352763390100",
+      "gtOrderNo": "1261221165204182",
+      "brand": "⻛帆",
+      "recipient": "贾⽂华",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352763390100.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352762442676",
+      "gtOrderNo": "1261221154903267",
+      "brand": "波斯",
+      "recipient": "杨可欣",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352762442676.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352761421109",
+      "gtOrderNo": "1261221164804149",
+      "brand": "海能达",
+      "recipient": "迟振峰",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352761421109.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352761280693",
+      "gtOrderNo": "1261221163603965",
+      "brand": "鲁堡",
+      "recipient": "贲⻜⻜",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352761280693.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352757962198",
+      "gtOrderNo": "1261221162103777",
+      "brand": "美沃奇",
+      "recipient": "杨宇",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352757962198.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352656635620",
+      "gtOrderNo": "1261221164304046",
+      "brand": "清靓",
+      "recipient": "邝颖瑶",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352656635620.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352656226564",
+      "gtOrderNo": "1261218165205991",
+      "brand": "清华同⽅",
+      "recipient": "李秋雯",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352656226564.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352656188676",
+      "gtOrderNo": "1261221160903570",
+      "brand": "得⼒",
+      "recipient": "邹建春",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352656188676.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352652826813",
+      "gtOrderNo": "1261221161103611",
+      "brand": "得⼒",
+      "recipient": "潘锐丰",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352652826813.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352652401277",
+      "gtOrderNo": "1261221154603218",
+      "brand": "",
+      "recipient": "张汶成",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352652401277.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352648912165",
+      "gtOrderNo": "1261221164104026",
+      "brand": "鲁堡",
+      "recipient": "贲⻜⻜",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352648912165.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352648831135",
+      "gtOrderNo": "1261221163003903",
+      "brand": "奥柏娜",
+      "recipient": "杨⽂",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352648831135.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352648665567",
+      "gtOrderNo": "1261221161503669",
+      "brand": "绿联",
+      "recipient": "王⼯",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352648665567.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
+    },
+    {
+      "jdOrderNo": "352648484869",
+      "gtOrderNo": "1261221161103601",
+      "brand": "第鑫",
+      "recipient": "李⼦鸣",
+      "batch": "2026-12-21/13-00",
+      "pdf": "pdfs/2026-12-21/13-00/352648484869.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-21T17:02:10+08:00"
     }
   ]
 }
