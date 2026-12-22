@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-22T13:42:35+08:00",
+  "totals": {
+    "orders": 2,
+    "orders_before_dedupe": 12216,
+    "fresh_from_scan": 2059,
+    "retained_from_old_index": 0,
+    "dropped_missing_pdf": 0,
+    "batches": 1,
+    "brands": 240
+  },
+  "batches": [
+    {
+      "id": "2026-12-22/13-00",
+      "count": 2
+    }
+  ],
+  "orders": [
+    {
+      "jdOrderNo": "352110197743",
+      "gtOrderNo": "1261222113202103",
+      "brand": "世达",
+      "recipient": "孙本胜",
+      "batch": "2026-12-22/13-00",
+      "pdf": "pdfs/2026-12-22/13-00/352110197743.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-22T13:42:34+08:00"
+    },
+    {
+      "jdOrderNo": "352110191887",
+      "gtOrderNo": "1261222113202100",
+      "brand": "世达",
+      "recipient": "孙本胜",
+      "batch": "2026-12-22/13-00",
+      "pdf": "pdfs/2026-12-22/13-00/352110191887.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-22T13:42:34+08:00"
+    }
+  ]
+}
