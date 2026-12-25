@@ -1,19 +1,19 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T14:14:51+08:00",
+  "generatedAt": "2026-12-25T14:57:12+08:00",
   "totals": {
-    "orders": 37,
-    "orders_before_dedupe": 15542,
-    "fresh_from_scan": 2532,
+    "orders": 45,
+    "orders_before_dedupe": 15816,
+    "fresh_from_scan": 2540,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
     "batches": 1,
-    "brands": 256
+    "brands": 257
   },
   "batches": [
     {
       "id": "2026-12-25/13-00",
-      "count": 37
+      "count": 45
     }
   ],
   "orders": [
@@ -386,6 +386,86 @@
       "pdf": "pdfs/2026-12-25/13-00/352154693996.pdf",
       "pageCount": 1,
       "exportedAt": "2026-12-25T14:14:51+08:00"
+    },
+    {
+      "jdOrderNo": "352697119486",
+      "gtOrderNo": "1261225144802299",
+      "brand": "惠普",
+      "recipient": "杨素素",
+      "batch": "2026-12-25/13-00",
+      "pdf": "pdfs/2026-12-25/13-00/352697119486.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T14:57:11+08:00"
+    },
+    {
+      "jdOrderNo": "352681396550",
+      "gtOrderNo": "1261225144802295",
+      "brand": "锦驰",
+      "recipient": "许佳伟",
+      "batch": "2026-12-25/13-00",
+      "pdf": "pdfs/2026-12-25/13-00/352681396550.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T14:57:11+08:00"
+    },
+    {
+      "jdOrderNo": "352622896170",
+      "gtOrderNo": "1261225143002202",
+      "brand": "绿联",
+      "recipient": "⻩⼩玲",
+      "batch": "2026-12-25/13-00",
+      "pdf": "pdfs/2026-12-25/13-00/352622896170.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T14:57:11+08:00"
+    },
+    {
+      "jdOrderNo": "352616889963",
+      "gtOrderNo": "1261225143602234",
+      "brand": "红旗",
+      "recipient": "贺江波",
+      "batch": "2026-12-25/13-00",
+      "pdf": "pdfs/2026-12-25/13-00/352616889963.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T14:57:11+08:00"
+    },
+    {
+      "jdOrderNo": "352521489137",
+      "gtOrderNo": "1261225143602231",
+      "brand": "漂靓靓",
+      "recipient": "刘礼庆",
+      "batch": "2026-12-25/13-00",
+      "pdf": "pdfs/2026-12-25/13-00/352521489137.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T14:57:11+08:00"
+    },
+    {
+      "jdOrderNo": "352405848258",
+      "gtOrderNo": "1261225143002191",
+      "brand": "⾦辉",
+      "recipient": "应姿",
+      "batch": "2026-12-25/13-00",
+      "pdf": "pdfs/2026-12-25/13-00/352405848258.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T14:57:11+08:00"
+    },
+    {
+      "jdOrderNo": "352405599010",
+      "gtOrderNo": "1261225141302095",
+      "brand": "⾦⻥",
+      "recipient": "郑群旺",
+      "batch": "2026-12-25/13-00",
+      "pdf": "pdfs/2026-12-25/13-00/352405599010.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T14:57:11+08:00"
+    },
+    {
+      "jdOrderNo": "352149411406",
+      "gtOrderNo": "1261225145302346",
+      "brand": "得印",
+      "recipient": "刘明珠",
+      "batch": "2026-12-25/13-00",
+      "pdf": "pdfs/2026-12-25/13-00/352149411406.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T14:57:11+08:00"
     }
   ]
 }
