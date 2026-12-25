@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-25T09:35:11+08:00",
+  "totals": {
+    "orders": 4,
+    "orders_before_dedupe": 15260,
+    "fresh_from_scan": 2499,
+    "retained_from_old_index": 0,
+    "dropped_missing_pdf": 0,
+    "batches": 1,
+    "brands": 255
+  },
+  "batches": [
+    {
+      "id": "2026-12-25/09-30",
+      "count": 4
+    }
+  ],
+  "orders": [
+    {
+      "jdOrderNo": "352153661324",
+      "gtOrderNo": "1261225085200241",
+      "brand": "世达",
+      "recipient": "张凯琪",
+      "batch": "2026-12-25/09-30",
+      "pdf": "pdfs/2026-12-25/09-30/352153661324.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T09:35:09+08:00"
+    },
+    {
+      "jdOrderNo": "352151357228",
+      "gtOrderNo": "1261224212704923",
+      "brand": "⾼壹⼯机",
+      "recipient": "张春",
+      "batch": "2026-12-25/09-30",
+      "pdf": "pdfs/2026-12-25/09-30/352151357228.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T09:35:09+08:00"
+    },
+    {
+      "jdOrderNo": "352145596078",
+      "gtOrderNo": "1261225083100124",
+      "brand": "爱国者",
+      "recipient": "宋云峰",
+      "batch": "2026-12-25/09-30",
+      "pdf": "pdfs/2026-12-25/09-30/352145596078.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T09:35:09+08:00"
+    },
+    {
+      "jdOrderNo": "352137334927",
+      "gtOrderNo": "1261224213204931",
+      "brand": "尚为",
+      "recipient": "史住辉",
+      "batch": "2026-12-25/09-30",
+      "pdf": "pdfs/2026-12-25/09-30/352137334927.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-25T09:35:09+08:00"
+    }
+  ]
+}
