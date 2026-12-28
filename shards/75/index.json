@@ -1,10 +1,10 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-28T18:01:07+08:00",
+  "generatedAt": "2026-12-28T19:17:52+08:00",
   "totals": {
-    "orders": 9,
-    "orders_before_dedupe": 16657,
-    "fresh_from_scan": 2730,
+    "orders": 10,
+    "orders_before_dedupe": 16877,
+    "fresh_from_scan": 2731,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
     "batches": 1,
@@ -12,8 +12,8 @@
   },
   "batches": [
     {
-      "id": "2026-12-28/13-00",
-      "count": 9
+      "id": "2026-12-28/18-00",
+      "count": 10
     }
   ],
   "orders": [
@@ -22,90 +22,100 @@
       "gtOrderNo": "1261228152802581",
       "brand": "红旗",
       "recipient": "胡茂杰－机电库",
-      "batch": "2026-12-28/13-00",
+      "batch": "2026-12-28/18-00",
       "pdf": "pdfs/2026-12-28/13-00/352428079043.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-28T18:01:06+08:00"
+      "exportedAt": "2026-12-28T19:17:51+08:00"
     },
     {
       "jdOrderNo": "352187102284",
       "gtOrderNo": "1261228170703491",
       "brand": "巨成云",
       "recipient": "袁可欣",
-      "batch": "2026-12-28/13-00",
+      "batch": "2026-12-28/18-00",
       "pdf": "pdfs/2026-12-28/13-00/352187102284.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-28T18:01:06+08:00"
+      "exportedAt": "2026-12-28T19:17:51+08:00"
     },
     {
       "jdOrderNo": "352186059053",
       "gtOrderNo": "1261228152702554",
       "brand": "美亚彩",
       "recipient": "隋春亮",
-      "batch": "2026-12-28/13-00",
+      "batch": "2026-12-28/18-00",
       "pdf": "pdfs/2026-12-28/13-00/352186059053.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-28T18:01:06+08:00"
+      "exportedAt": "2026-12-28T19:17:51+08:00"
     },
     {
       "jdOrderNo": "352179338158",
       "gtOrderNo": "1261228171903586",
       "brand": "尚为",
       "recipient": "陈晖",
-      "batch": "2026-12-28/13-00",
+      "batch": "2026-12-28/18-00",
       "pdf": "pdfs/2026-12-28/13-00/352179338158.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-28T18:01:06+08:00"
+      "exportedAt": "2026-12-28T19:17:51+08:00"
     },
     {
       "jdOrderNo": "352177968814",
       "gtOrderNo": "1261228145702300",
       "brand": "鲁堡",
       "recipient": "恒泰润和",
-      "batch": "2026-12-28/13-00",
+      "batch": "2026-12-28/18-00",
       "pdf": "pdfs/2026-12-28/13-00/352177968814.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-28T18:01:06+08:00"
+      "exportedAt": "2026-12-28T19:17:51+08:00"
     },
     {
       "jdOrderNo": "352173331695",
       "gtOrderNo": "1261228173603712",
       "brand": "公⽜",
       "recipient": "李嫣",
-      "batch": "2026-12-28/13-00",
+      "batch": "2026-12-28/18-00",
       "pdf": "pdfs/2026-12-28/13-00/352173331695.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-28T18:01:06+08:00"
+      "exportedAt": "2026-12-28T19:17:51+08:00"
     },
     {
       "jdOrderNo": "352172735983",
       "gtOrderNo": "1261228163503239",
       "brand": "莱盛",
       "recipient": "肖尧",
-      "batch": "2026-12-28/13-00",
+      "batch": "2026-12-28/18-00",
       "pdf": "pdfs/2026-12-28/13-00/352172735983.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-28T18:01:06+08:00"
+      "exportedAt": "2026-12-28T19:17:51+08:00"
     },
     {
       "jdOrderNo": "352172723951",
       "gtOrderNo": "1261228163203221",
       "brand": "鑫铭益",
       "recipient": "武为⺠",
-      "batch": "2026-12-28/13-00",
+      "batch": "2026-12-28/18-00",
       "pdf": "pdfs/2026-12-28/13-00/352172723951.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-28T18:01:06+08:00"
+      "exportedAt": "2026-12-28T19:17:51+08:00"
     },
     {
       "jdOrderNo": "352172707343",
       "gtOrderNo": "1261228162903173",
       "brand": "尚为",
       "recipient": "张贺",
-      "batch": "2026-12-28/13-00",
+      "batch": "2026-12-28/18-00",
       "pdf": "pdfs/2026-12-28/13-00/352172707343.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-28T18:01:06+08:00"
+      "exportedAt": "2026-12-28T19:17:51+08:00"
+    },
+    {
+      "jdOrderNo": "352729258564",
+      "gtOrderNo": "1261228181103866",
+      "brand": "⾼壹⼯机",
+      "recipient": "王振",
+      "batch": "2026-12-28/18-00",
+      "pdf": "pdfs/2026-12-28/18-00/352729258564.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-28T19:17:51+08:00"
     }
   ]
 }
