@@ -1,31 +1,15 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-17T19:01:53+08:00",
+  "generatedAt": "2026-12-30T13:58:26+08:00",
   "totals": {
-    "orders": 1,
-    "orders_before_dedupe": 5620,
-    "fresh_from_scan": 1406,
+    "orders": 0,
+    "orders_before_dedupe": 16581,
+    "fresh_from_scan": 2641,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 1,
-    "brands": 219
+    "batches": 0,
+    "brands": 265
   },
-  "batches": [
-    {
-      "id": "2026-12-14/13-00",
-      "count": 1
-    }
-  ],
-  "orders": [
-    {
-      "jdOrderNo": "352319610397",
-      "gtOrderNo": "1261124171110396",
-      "brand": "海尔",
-      "recipient": "张蕾",
-      "batch": "2026-12-14/13-00",
-      "pdf": "pdfs/2026-12-08/09-30/352319610397.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-14T14:12:22+08:00"
-    }
-  ]
+  "batches": [],
+  "orders": []
 }

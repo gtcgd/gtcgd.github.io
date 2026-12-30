@@ -1,69 +1,35 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-17T19:01:53+08:00",
+  "generatedAt": "2026-12-30T13:58:26+08:00",
   "totals": {
-    "orders": 7,
-    "orders_before_dedupe": 5620,
-    "fresh_from_scan": 1406,
+    "orders": 3,
+    "orders_before_dedupe": 16581,
+    "fresh_from_scan": 2641,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 3,
-    "brands": 219
+    "batches": 2,
+    "brands": 265
   },
   "batches": [
     {
-      "id": "2026-12-17/18-00",
+      "id": "2026-12-21/13-00",
       "count": 1
     },
     {
       "id": "2026-12-15/09-30",
       "count": 2
-    },
-    {
-      "id": "2026-12-14/13-00",
-      "count": 4
     }
   ],
   "orders": [
-    {
-      "jdOrderNo": "352433264459",
-      "gtOrderNo": "1261208094201630",
-      "brand": "甄铭质洁",
-      "recipient": "付熠晨",
-      "batch": "2026-12-14/13-00",
-      "pdf": "pdfs/2026-12-08/09-30/352433264459.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-14T14:12:22+08:00"
-    },
     {
       "jdOrderNo": "352365662008",
       "gtOrderNo": "1261207171809556",
       "brand": "⻉⼯",
       "recipient": "丘进",
-      "batch": "2026-12-17/18-00",
+      "batch": "2026-12-21/13-00",
       "pdf": "pdfs/2026-12-08/09-30/352365662008.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-17T18:47:34+08:00"
-    },
-    {
-      "jdOrderNo": "352215479363",
-      "gtOrderNo": "1261208094301644",
-      "brand": "洁诺环通",
-      "recipient": "付熠晨",
-      "batch": "2026-12-14/13-00",
-      "pdf": "pdfs/2026-12-08/09-30/352215479363.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-14T14:12:22+08:00"
-    },
-    {
-      "jdOrderNo": "352215430723",
-      "gtOrderNo": "1261208094401691",
-      "brand": "洁诺环通",
-      "recipient": "付熠晨",
-      "batch": "2026-12-14/13-00",
-      "pdf": "pdfs/2026-12-08/09-30/352215430723.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-14T14:12:22+08:00"
+      "exportedAt": "2026-12-21T13:07:38+08:00"
     },
     {
       "jdOrderNo": "352208734915",
@@ -74,16 +40,6 @@
       "pdf": "pdfs/2026-12-08/09-30/352208734915.pdf",
       "pageCount": 1,
       "exportedAt": "2026-12-15T09:50:12+08:00"
-    },
-    {
-      "jdOrderNo": "351959551663",
-      "gtOrderNo": "1261208094301655",
-      "brand": "洁诺环通",
-      "recipient": "付熠晨",
-      "batch": "2026-12-14/13-00",
-      "pdf": "pdfs/2026-12-08/09-30/351959551663.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-14T14:12:22+08:00"
     },
     {
       "jdOrderNo": "351958190702",
