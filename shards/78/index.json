@@ -1,0 +1,81 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-30T18:51:25+08:00",
+  "totals": {
+    "orders": 6,
+    "orders_before_dedupe": 16834,
+    "fresh_from_scan": 2693,
+    "retained_from_old_index": 0,
+    "dropped_missing_pdf": 0,
+    "batches": 1,
+    "brands": 268
+  },
+  "batches": [
+    {
+      "id": "2026-12-30/18-00",
+      "count": 6
+    }
+  ],
+  "orders": [
+    {
+      "jdOrderNo": "352206005581",
+      "gtOrderNo": "1261230150802399",
+      "brand": "锦驰",
+      "recipient": "邓建",
+      "batch": "2026-12-30/18-00",
+      "pdf": "pdfs/2026-12-30/18-00/352206005581.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-30T18:51:24+08:00"
+    },
+    {
+      "jdOrderNo": "352199358766",
+      "gtOrderNo": "1261230165903365",
+      "brand": "美沃奇",
+      "recipient": "晏婷",
+      "batch": "2026-12-30/18-00",
+      "pdf": "pdfs/2026-12-30/18-00/352199358766.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-30T18:51:24+08:00"
+    },
+    {
+      "jdOrderNo": "352198368302",
+      "gtOrderNo": "1261230152502528",
+      "brand": "姚江",
+      "recipient": "倪鹏",
+      "batch": "2026-12-30/18-00",
+      "pdf": "pdfs/2026-12-30/18-00/352198368302.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-30T18:51:24+08:00"
+    },
+    {
+      "jdOrderNo": "352197809486",
+      "gtOrderNo": "1261230142202097",
+      "brand": "巨成云",
+      "recipient": "崔伟健",
+      "batch": "2026-12-30/18-00",
+      "pdf": "pdfs/2026-12-30/18-00/352197809486.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-30T18:51:24+08:00"
+    },
+    {
+      "jdOrderNo": "352193896783",
+      "gtOrderNo": "1261230180303677",
+      "brand": "惠普",
+      "recipient": "机务段指挥中⼼",
+      "batch": "2026-12-30/18-00",
+      "pdf": "pdfs/2026-12-30/18-00/352193896783.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-30T18:51:24+08:00"
+    },
+    {
+      "jdOrderNo": "352193613039",
+      "gtOrderNo": "1261230173603570",
+      "brand": "韩玺",
+      "recipient": "陈淑贤",
+      "batch": "2026-12-30/18-00",
+      "pdf": "pdfs/2026-12-30/18-00/352193613039.pdf",
+      "pageCount": 1,
+      "exportedAt": "2026-12-30T18:51:24+08:00"
+    }
+  ]
+}
