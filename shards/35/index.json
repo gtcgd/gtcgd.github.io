@@ -1,50 +1,22 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-30T13:58:26+08:00",
+  "generatedAt": "2026-12-31T11:23:05+08:00",
   "totals": {
-    "orders": 8,
-    "orders_before_dedupe": 16581,
-    "fresh_from_scan": 2641,
+    "orders": 3,
+    "orders_before_dedupe": 15991,
+    "fresh_from_scan": 2461,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 3,
-    "brands": 265
+    "batches": 1,
+    "brands": 255
   },
   "batches": [
     {
       "id": "2026-12-18/13-00",
       "count": 3
-    },
-    {
-      "id": "2026-12-15/13-00",
-      "count": 3
-    },
-    {
-      "id": "2026-12-15/09-30",
-      "count": 2
     }
   ],
   "orders": [
-    {
-      "jdOrderNo": "352416184925",
-      "gtOrderNo": "1261202174311700",
-      "brand": "简⼯智能",
-      "recipient": "王贵",
-      "batch": "2026-12-15/13-00",
-      "pdf": "pdfs/2026-12-08/09-30/352416184925.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T16:35:20+08:00"
-    },
-    {
-      "jdOrderNo": "352412143007",
-      "gtOrderNo": "1261202174311702",
-      "brand": "简⼯智能",
-      "recipient": "赵以钊",
-      "batch": "2026-12-15/13-00",
-      "pdf": "pdfs/2026-12-08/09-30/352412143007.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T16:35:20+08:00"
-    },
     {
       "jdOrderNo": "352234061360",
       "gtOrderNo": "1261202142506336",
@@ -64,36 +36,6 @@
       "pdf": "pdfs/2026-12-08/09-30/352170211841.pdf",
       "pageCount": 1,
       "exportedAt": "2026-12-18T13:02:35+08:00"
-    },
-    {
-      "jdOrderNo": "352164353282",
-      "gtOrderNo": "1261202174311701",
-      "brand": "简⼯智能",
-      "recipient": "刘洋铭",
-      "batch": "2026-12-15/13-00",
-      "pdf": "pdfs/2026-12-08/09-30/352164353282.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T16:35:20+08:00"
-    },
-    {
-      "jdOrderNo": "352531709748",
-      "gtOrderNo": "1261203073600063",
-      "brand": "⾼壹⼯机",
-      "recipient": "⾼建",
-      "batch": "2026-12-15/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352531709748.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T09:50:12+08:00"
-    },
-    {
-      "jdOrderNo": "352461151140",
-      "gtOrderNo": "1261203074000077",
-      "brand": "⾼壹⼯机",
-      "recipient": "涂刚",
-      "batch": "2026-12-15/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352461151140.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T09:50:12+08:00"
     },
     {
       "jdOrderNo": "352396645064",

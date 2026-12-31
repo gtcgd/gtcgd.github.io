@@ -1,55 +1,45 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-17T19:01:53+08:00",
+  "generatedAt": "2026-12-31T11:23:05+08:00",
   "totals": {
-    "orders": 4,
-    "orders_before_dedupe": 5620,
-    "fresh_from_scan": 1406,
+    "orders": 3,
+    "orders_before_dedupe": 15991,
+    "fresh_from_scan": 2461,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
     "batches": 2,
-    "brands": 219
+    "brands": 255
   },
   "batches": [
     {
-      "id": "2026-12-17/18-00",
-      "count": 3
+      "id": "2026-12-18/13-00",
+      "count": 2
     },
     {
-      "id": "2026-12-15/13-00",
+      "id": "2026-12-17/18-00",
       "count": 1
     }
   ],
   "orders": [
     {
-      "jdOrderNo": "352359015815",
-      "gtOrderNo": "1261125162808911",
-      "brand": "厨丰达",
-      "recipient": "吴可菲",
-      "batch": "2026-12-15/13-00",
-      "pdf": "pdfs/2026-12-08/09-30/352359015815.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T16:35:20+08:00"
-    },
-    {
       "jdOrderNo": "352448116663",
       "gtOrderNo": "1261126172009477",
       "brand": "宝塔⼭漆",
       "recipient": "电检⽊合买提",
-      "batch": "2026-12-17/18-00",
+      "batch": "2026-12-18/13-00",
       "pdf": "pdfs/2026-12-08/09-30/352448116663.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-17T18:47:34+08:00"
+      "exportedAt": "2026-12-18T13:02:35+08:00"
     },
     {
       "jdOrderNo": "352312840171",
       "gtOrderNo": "1261126172009475",
       "brand": "宝塔⼭漆",
       "recipient": "内燃⽊合买提",
-      "batch": "2026-12-17/18-00",
+      "batch": "2026-12-18/13-00",
       "pdf": "pdfs/2026-12-08/09-30/352312840171.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-17T18:47:34+08:00"
+      "exportedAt": "2026-12-18T13:02:35+08:00"
     },
     {
       "jdOrderNo": "352172346128",

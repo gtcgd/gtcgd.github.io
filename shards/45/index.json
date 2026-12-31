@@ -1,14 +1,14 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-30T13:58:26+08:00",
+  "generatedAt": "2026-12-31T11:23:05+08:00",
   "totals": {
-    "orders": 11,
-    "orders_before_dedupe": 16581,
-    "fresh_from_scan": 2641,
+    "orders": 7,
+    "orders_before_dedupe": 15991,
+    "fresh_from_scan": 2461,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 7,
-    "brands": 265
+    "batches": 6,
+    "brands": 255
   },
   "batches": [
     {
@@ -34,10 +34,6 @@
     {
       "id": "2026-12-16/09-30",
       "count": 1
-    },
-    {
-      "id": "2026-12-15/13-00",
-      "count": 4
     }
   ],
   "orders": [
@@ -92,26 +88,6 @@
       "exportedAt": "2026-12-17T15:49:45+08:00"
     },
     {
-      "jdOrderNo": "352512646117",
-      "gtOrderNo": "1261208173610422",
-      "brand": "",
-      "recipient": "⽯德军",
-      "batch": "2026-12-15/13-00",
-      "pdf": "pdfs/2026-12-08/18-00/352512646117.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T16:35:20+08:00"
-    },
-    {
-      "jdOrderNo": "352490634364",
-      "gtOrderNo": "1261208173610428",
-      "brand": "",
-      "recipient": "翟宇",
-      "batch": "2026-12-15/13-00",
-      "pdf": "pdfs/2026-12-08/18-00/352490634364.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T16:35:20+08:00"
-    },
-    {
       "jdOrderNo": "352454013832",
       "gtOrderNo": "1261208164109118",
       "brand": "美沃奇",
@@ -122,16 +98,6 @@
       "exportedAt": "2026-12-18T13:02:35+08:00"
     },
     {
-      "jdOrderNo": "352444675146",
-      "gtOrderNo": "1261208173610429",
-      "brand": "",
-      "recipient": "代汶浩",
-      "batch": "2026-12-15/13-00",
-      "pdf": "pdfs/2026-12-08/18-00/352444675146.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T16:35:20+08:00"
-    },
-    {
       "jdOrderNo": "352443792970",
       "gtOrderNo": "1261208161208418",
       "brand": "得⼒",
@@ -140,16 +106,6 @@
       "pdf": "pdfs/2026-12-08/18-00/352443792970.pdf",
       "pageCount": 1,
       "exportedAt": "2026-12-16T16:49:35+08:00"
-    },
-    {
-      "jdOrderNo": "352311100176",
-      "gtOrderNo": "1261208173610431",
-      "brand": "",
-      "recipient": "张良",
-      "batch": "2026-12-15/13-00",
-      "pdf": "pdfs/2026-12-08/18-00/352311100176.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T16:35:20+08:00"
     }
   ]
 }

@@ -1,23 +1,19 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-30T13:58:26+08:00",
+  "generatedAt": "2026-12-31T11:23:05+08:00",
   "totals": {
-    "orders": 3,
-    "orders_before_dedupe": 16581,
-    "fresh_from_scan": 2641,
+    "orders": 1,
+    "orders_before_dedupe": 15991,
+    "fresh_from_scan": 2461,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
-    "batches": 2,
-    "brands": 265
+    "batches": 1,
+    "brands": 255
   },
   "batches": [
     {
       "id": "2026-12-21/13-00",
       "count": 1
-    },
-    {
-      "id": "2026-12-15/09-30",
-      "count": 2
     }
   ],
   "orders": [
@@ -30,26 +26,6 @@
       "pdf": "pdfs/2026-12-08/09-30/352365662008.pdf",
       "pageCount": 1,
       "exportedAt": "2026-12-21T13:07:38+08:00"
-    },
-    {
-      "jdOrderNo": "352208734915",
-      "gtOrderNo": "1261207144705847",
-      "brand": "华为",
-      "recipient": "巨红⽟",
-      "batch": "2026-12-15/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/352208734915.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T09:50:12+08:00"
-    },
-    {
-      "jdOrderNo": "351958190702",
-      "gtOrderNo": "1261207132004738",
-      "brand": "兴⾣",
-      "recipient": "常奇",
-      "batch": "2026-12-15/09-30",
-      "pdf": "pdfs/2026-12-08/09-30/351958190702.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T09:50:12+08:00"
     }
   ]
 }

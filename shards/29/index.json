@@ -1,22 +1,22 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-17T19:01:53+08:00",
+  "generatedAt": "2026-12-31T11:23:05+08:00",
   "totals": {
-    "orders": 3,
-    "orders_before_dedupe": 5620,
-    "fresh_from_scan": 1406,
+    "orders": 2,
+    "orders_before_dedupe": 15991,
+    "fresh_from_scan": 2461,
     "retained_from_old_index": 0,
     "dropped_missing_pdf": 0,
     "batches": 2,
-    "brands": 219
+    "brands": 255
   },
   "batches": [
     {
-      "id": "2026-12-17/18-00",
-      "count": 2
+      "id": "2026-12-31/09-30",
+      "count": 1
     },
     {
-      "id": "2026-12-15/13-00",
+      "id": "2026-12-22/09-30",
       "count": 1
     }
   ],
@@ -26,30 +26,20 @@
       "gtOrderNo": "1261123092401228",
       "brand": "卫俪",
       "recipient": "杜忠学",
-      "batch": "2026-12-17/18-00",
+      "batch": "2026-12-22/09-30",
       "pdf": "pdfs/2026-12-08/09-30/352407886966.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-17T18:47:34+08:00"
-    },
-    {
-      "jdOrderNo": "352285076522",
-      "gtOrderNo": "1261123110504162",
-      "brand": "简⼯智能",
-      "recipient": "俄吉尔合",
-      "batch": "2026-12-15/13-00",
-      "pdf": "pdfs/2026-12-08/09-30/352285076522.pdf",
-      "pageCount": 1,
-      "exportedAt": "2026-12-15T16:35:20+08:00"
+      "exportedAt": "2026-12-22T09:18:40+08:00"
     },
     {
       "jdOrderNo": "352411364439",
       "gtOrderNo": "1261123142306050",
       "brand": "⼤华",
       "recipient": "王伟",
-      "batch": "2026-12-17/18-00",
+      "batch": "2026-12-31/09-30",
       "pdf": "pdfs/2026-12-08/09-30/352411364439.pdf",
       "pageCount": 1,
-      "exportedAt": "2026-12-17T18:47:34+08:00"
+      "exportedAt": "2026-12-31T11:23:04+08:00"
     }
   ]
 }
